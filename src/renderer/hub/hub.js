@@ -146,7 +146,7 @@ async function loadOverview() {
     document.getElementById('ov-accuracy').textContent = result.user.accuracy_rate != null ? `${result.user.accuracy_rate}%` : '—';
     const badgesEl = document.getElementById('ov-badges');
     badgesEl.innerHTML = (result.badges || []).length
-      ? result.badges.map(b => `<span class="badge-chip">${escapeHtml(b.icon || '🏆')} ${escapeHtml(b.name || b.label || 'Badge')}</span>`).join('')
+      ? result.badges.map(b => `<span class="badge-chip">${escapeHtml(b.badge_icon || b.icon || '🏆')} ${escapeHtml(b.badge_name || b.name || b.label || 'Badge')}</span>`).join('')
       : '<span style="font-size:12px;color:var(--gray400);">No badges yet — submit your first claim to start earning.</span>';
   }
   renderSidebar();

@@ -1,9 +1,9 @@
 
-> factchecker-pro-desktop@1.8.0 dist
+> factchecker-pro-desktop@1.8.3 dist
 > npm run build:native-host && cross-env CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --win nsis --x64 --arm64
 
 
-> factchecker-pro-desktop@1.8.0 build:native-host
+> factchecker-pro-desktop@1.8.3 build:native-host
 > pkg native-host/host.js --target node18-win-x64 --output native-host/fc-native-host.exe
 
 > pkg@5.8.1
@@ -45,3 +45,8 @@
   • signing with signtool.exe  path=release\FactCheckerPro-Setup-arm64.exe
   • no signing info identified, signing is skipped  signHook=false cscInfo=null
   • building block map  blockMapFile=release\FactCheckerPro-Setup-arm64.exe.blockmap
+npm notice
+npm notice New minor version of npm available! 11.12.1 -> 11.21.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.3
+npm notice To update run: npm install -g npm@11.21.3
+npm notice
