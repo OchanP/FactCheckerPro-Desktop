@@ -9,7 +9,7 @@
     { id: 'play',   label: 'Play',            open: false, items: ['factplay', 'league'] },
     { id: 'vote',   label: 'Elections',       open: false, items: ['election-nl', 'election-global', 'results'] },
     { id: 'social', label: 'Fact Square',     open: false, items: ['activity', 'events'] },
-    { id: 'acct',   label: 'Account',         open: true,  items: ['profile', 'settings', 'help', 'moderation'] },
+    { id: 'acct',   label: 'Account',         open: true,  items: ['profile', 'teams', 'settings', 'help', 'moderation'] },
   ];
   const KEY = 'fcpNavGroups';
   let saved = {};
